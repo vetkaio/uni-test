@@ -1,0 +1,42 @@
+{
+  "file": "model1.pt",
+  "title": "Модель 1: GRU по окну продаж",
+  "change": "исходная модель",
+  "spec": {
+    "window": 28,
+    "layers": 1,
+    "hidden": 32,
+    "learning_rate": 0.003,
+    "calendar": false,
+    "log_target": false,
+    "loss": "mse",
+    "members": 1,
+    "per_series": false,
+    "lags": false,
+    "embedding": 8,
+    "dropout": 0.0,
+    "weight_decay": 0.0,
+    "patience": 10
+  },
+  "epochs": 11,
+  "member_epochs": [
+    11
+  ],
+  "search_trained_on": [
+    "2021-01-02",
+    "2022-06-10"
+  ],
+  "early_stopping_on": [
+    "2022-06-11",
+    "2022-08-05"
+  ],
+  "final_trained_on": [
+    "2021-01-02",
+    "2022-08-05"
+  ],
+  "tested_on": [
+    "2022-08-06",
+    "2022-09-30"
+  ],
+  "attempts": []
+}

@@ -1,0 +1,86 @@
+{
+  "validation": {
+    "mae": 5.74,
+    "wape": 0.2438
+  },
+  "test": {
+    "mae": 6.462,
+    "rmse": 19.805,
+    "wape": 0.29,
+    "weekly_wape": 0.2061
+  },
+  "errors_test": {
+    "weekday": [
+      {
+        "weekday": "Пн",
+        "mae": 7.528
+      },
+      {
+        "weekday": "Вт",
+        "mae": 4.945
+      },
+      {
+        "weekday": "Ср",
+        "mae": 5.379
+      },
+      {
+        "weekday": "Чт",
+        "mae": 8.163
+      },
+      {
+        "weekday": "Пт",
+        "mae": 6.0
+      },
+      {
+        "weekday": "Сб",
+        "mae": 4.964
+      },
+      {
+        "weekday": "Вс",
+        "mae": 8.256
+      }
+    ],
+    "horizon": [
+      {
+        "horizon_day": 1,
+        "mae": 4.964
+      },
+      {
+        "horizon_day": 2,
+        "mae": 8.256
+      },
+      {
+        "horizon_day": 3,
+        "mae": 7.528
+      },
+      {
+        "horizon_day": 4,
+        "mae": 4.945
+      },
+      {
+        "horizon_day": 5,
+        "mae": 5.379
+      },
+      {
+        "horizon_day": 6,
+        "mae": 8.163
+      },
+      {
+        "horizon_day": 7,
+        "mae": 6.0
+      }
+    ],
+    "closed": [
+      {
+        "closed": false,
+        "days": 54,
+        "mae": 6.11
+      },
+      {
+        "closed": true,
+        "days": 2,
+        "mae": 15.974
+      }
+    ]
+  }
+}

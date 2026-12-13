@@ -1,0 +1,71 @@
+{
+  "file": "model3.pt",
+  "title": "Модель 3: GRU с календарём, второе улучшение",
+  "change": "среднее прогнозов 5 сетей с разными фиксированными зёрнами",
+  "spec": {
+    "window": 28,
+    "layers": 1,
+    "hidden": 32,
+    "learning_rate": 0.003,
+    "calendar": true,
+    "log_target": false,
+    "loss": "mse",
+    "members": 5,
+    "per_series": false,
+    "lags": false,
+    "embedding": 8,
+    "dropout": 0.0,
+    "weight_decay": 0.0,
+    "patience": 10
+  },
+  "epochs": 5,
+  "member_epochs": [
+    5,
+    3,
+    6,
+    4,
+    5
+  ],
+  "search_trained_on": [
+    "2021-01-02",
+    "2022-06-10"
+  ],
+  "early_stopping_on": [
+    "2022-06-11",
+    "2022-08-05"
+  ],
+  "final_trained_on": [
+    "2021-01-02",
+    "2022-08-05"
+  ],
+  "tested_on": [
+    "2022-08-06",
+    "2022-09-30"
+  ],
+  "attempts": [
+    {
+      "change": "потеря L1 вместо MSE",
+      "val_mae": 6.176,
+      "val_wape": 0.2623,
+      "better_than_previous": true
+    },
+    {
+      "change": "логарифм продаж log(1+x), обратно через exp(x)−1",
+      "val_mae": 6.474,
+      "val_wape": 0.275,
+      "better_than_previous": false
+    },
+    {
+      "change": "среднее прогнозов 5 сетей с разными фиксированными зёрнами",
+      "val_mae": 5.74,
+      "val_wape": 0.2438,
+      "better_than_previous": true
+    },
+    {
+      "change": "потеря L1 вместо MSE + среднее прогнозов 5 сетей с разными фиксированными зёрнами",
+      "val_mae": 5.855,
+      "val_wape": 0.2487,
+      "better_than_previous": true
+    }
+  ]
+}

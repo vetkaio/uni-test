@@ -1,0 +1,291 @@
+{
+  "data": {
+    "from": "2021-01-02",
+    "to": "2022-09-30",
+    "items": 28,
+    "rows": 17836,
+    "synthetic": false
+  },
+  "split": {
+    "train": [
+      "2021-01-02",
+      "2022-06-10"
+    ],
+    "validation": [
+      "2022-06-11",
+      "2022-08-05"
+    ],
+    "test": [
+      "2022-08-06",
+      "2022-09-30"
+    ]
+  },
+  "horizon_days": 7,
+  "chosen": {
+    "window": 28,
+    "layers": 1,
+    "hidden": 32,
+    "learning_rate": 0.003,
+    "epochs": 25
+  },
+  "scores": [
+    {
+      "name": "gru",
+      "title": "Нейросеть GRU",
+      "mae": 5.169,
+      "rmse": 12.881,
+      "wape": 0.232,
+      "weekly_wape": 0.1592
+    },
+    {
+      "name": "naive_week",
+      "title": "Как неделю назад",
+      "mae": 8.024,
+      "rmse": 21.896,
+      "wape": 0.3601
+    },
+    {
+      "name": "moving_average",
+      "title": "Скользящее среднее",
+      "mae": 11.588,
+      "rmse": 35.288,
+      "wape": 0.52
+    }
+  ],
+  "runs": [
+    {
+      "run": 1,
+      "window": 14,
+      "layers": 1,
+      "hidden": 32,
+      "learning_rate": 0.001,
+      "epochs": 12,
+      "val_mae": 7.23,
+      "val_wape": 0.3071,
+      "chosen": false
+    },
+    {
+      "run": 2,
+      "window": 14,
+      "layers": 1,
+      "hidden": 32,
+      "learning_rate": 0.003,
+      "epochs": 10,
+      "val_mae": 7.354,
+      "val_wape": 0.3123,
+      "chosen": false
+    },
+    {
+      "run": 3,
+      "window": 14,
+      "layers": 1,
+      "hidden": 64,
+      "learning_rate": 0.001,
+      "epochs": 2,
+      "val_mae": 7.496,
+      "val_wape": 0.3183,
+      "chosen": false
+    },
+    {
+      "run": 4,
+      "window": 14,
+      "layers": 1,
+      "hidden": 64,
+      "learning_rate": 0.003,
+      "epochs": 2,
+      "val_mae": 7.826,
+      "val_wape": 0.3324,
+      "chosen": false
+    },
+    {
+      "run": 5,
+      "window": 14,
+      "layers": 2,
+      "hidden": 32,
+      "learning_rate": 0.001,
+      "epochs": 4,
+      "val_mae": 7.739,
+      "val_wape": 0.3287,
+      "chosen": false
+    },
+    {
+      "run": 6,
+      "window": 14,
+      "layers": 2,
+      "hidden": 32,
+      "learning_rate": 0.003,
+      "epochs": 2,
+      "val_mae": 7.687,
+      "val_wape": 0.3265,
+      "chosen": false
+    },
+    {
+      "run": 7,
+      "window": 14,
+      "layers": 2,
+      "hidden": 64,
+      "learning_rate": 0.001,
+      "epochs": 2,
+      "val_mae": 7.722,
+      "val_wape": 0.3279,
+      "chosen": false
+    },
+    {
+      "run": 8,
+      "window": 14,
+      "layers": 2,
+      "hidden": 64,
+      "learning_rate": 0.003,
+      "epochs": 3,
+      "val_mae": 7.738,
+      "val_wape": 0.3286,
+      "chosen": false
+    },
+    {
+      "run": 9,
+      "window": 28,
+      "layers": 1,
+      "hidden": 32,
+      "learning_rate": 0.001,
+      "epochs": 12,
+      "val_mae": 7.504,
+      "val_wape": 0.3187,
+      "chosen": false
+    },
+    {
+      "run": 10,
+      "window": 28,
+      "layers": 1,
+      "hidden": 32,
+      "learning_rate": 0.003,
+      "epochs": 11,
+      "val_mae": 7.204,
+      "val_wape": 0.3059,
+      "chosen": true
+    },
+    {
+      "run": 11,
+      "window": 28,
+      "layers": 1,
+      "hidden": 64,
+      "learning_rate": 0.001,
+      "epochs": 2,
+      "val_mae": 7.581,
+      "val_wape": 0.322,
+      "chosen": false
+    },
+    {
+      "run": 12,
+      "window": 28,
+      "layers": 1,
+      "hidden": 64,
+      "learning_rate": 0.003,
+      "epochs": 2,
+      "val_mae": 7.698,
+      "val_wape": 0.3269,
+      "chosen": false
+    },
+    {
+      "run": 13,
+      "window": 28,
+      "layers": 2,
+      "hidden": 32,
+      "learning_rate": 0.001,
+      "epochs": 3,
+      "val_mae": 7.844,
+      "val_wape": 0.3331,
+      "chosen": false
+    },
+    {
+      "run": 14,
+      "window": 28,
+      "layers": 2,
+      "hidden": 32,
+      "learning_rate": 0.003,
+      "epochs": 1,
+      "val_mae": 7.788,
+      "val_wape": 0.3308,
+      "chosen": false
+    },
+    {
+      "run": 15,
+      "window": 28,
+      "layers": 2,
+      "hidden": 64,
+      "learning_rate": 0.001,
+      "epochs": 3,
+      "val_mae": 7.526,
+      "val_wape": 0.3196,
+      "chosen": false
+    },
+    {
+      "run": 16,
+      "window": 28,
+      "layers": 2,
+      "hidden": 64,
+      "learning_rate": 0.003,
+      "epochs": 1,
+      "val_mae": 7.392,
+      "val_wape": 0.3139,
+      "chosen": false
+    }
+  ],
+  "models": [
+    {
+      "file": "model1.pt",
+      "title": "Модель 1: GRU по окну продаж",
+      "change": "исходная модель",
+      "val_mae": 7.204,
+      "val_wape": 0.3059,
+      "mae": 7.998,
+      "rmse": 24.977,
+      "wape": 0.3589,
+      "weekly_wape": 0.2429,
+      "accuracy_percent": 64.11,
+      "weekly_accuracy_percent": 75.71
+    },
+    {
+      "file": "model2.pt",
+      "title": "Модель 2: GRU с календарём",
+      "change": "календарь дней окна и 7 целевых дней: день недели, сезон, праздник, закрытие",
+      "val_mae": 6.291,
+      "val_wape": 0.2672,
+      "mae": 6.644,
+      "rmse": 20.469,
+      "wape": 0.2982,
+      "weekly_wape": 0.2125,
+      "accuracy_percent": 70.18,
+      "weekly_accuracy_percent": 78.75
+    },
+    {
+      "file": "model3.pt",
+      "title": "Модель 3: GRU с календарём, второе улучшение",
+      "change": "среднее прогнозов 5 сетей с разными фиксированными зёрнами",
+      "val_mae": 5.74,
+      "val_wape": 0.2438,
+      "mae": 6.462,
+      "rmse": 19.805,
+      "wape": 0.29,
+      "weekly_wape": 0.2061,
+      "accuracy_percent": 71.0,
+      "weekly_accuracy_percent": 79.39
+    },
+    {
+      "file": "model4.pt",
+      "title": "Модель 4: третье улучшение",
+      "change": "общая сеть по одному товару: окно товара, календарь и вектор товара + среднее 5 сетей с фиксированными зёрнами",
+      "val_mae": 4.573,
+      "val_wape": 0.1942,
+      "mae": 5.169,
+      "rmse": 12.881,
+      "wape": 0.232,
+      "weekly_wape": 0.1592,
+      "accuracy_percent": 76.8,
+      "weekly_accuracy_percent": 84.08
+    }
+  ],
+  "better_model": "model4.pt",
+  "accuracy_percent": 76.8,
+  "weekly_wape": 0.1592,
+  "weekly_accuracy_percent": 84.08
+}

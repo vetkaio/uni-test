@@ -1,0 +1,71 @@
+{
+  "file": "model4.pt",
+  "title": "Модель 4: третье улучшение",
+  "change": "общая сеть по одному товару: окно товара, календарь и вектор товара + среднее 5 сетей с фиксированными зёрнами",
+  "spec": {
+    "window": 28,
+    "layers": 1,
+    "hidden": 32,
+    "learning_rate": 0.003,
+    "calendar": true,
+    "log_target": false,
+    "loss": "mse",
+    "members": 5,
+    "per_series": true,
+    "lags": false,
+    "embedding": 8,
+    "dropout": 0.0,
+    "weight_decay": 0.0,
+    "patience": 10
+  },
+  "epochs": 25,
+  "member_epochs": [
+    25,
+    28,
+    42,
+    50,
+    47
+  ],
+  "search_trained_on": [
+    "2021-01-02",
+    "2022-06-10"
+  ],
+  "early_stopping_on": [
+    "2022-06-11",
+    "2022-08-05"
+  ],
+  "final_trained_on": [
+    "2021-01-02",
+    "2022-08-05"
+  ],
+  "tested_on": [
+    "2022-08-06",
+    "2022-09-30"
+  ],
+  "attempts": [
+    {
+      "change": "общая сеть по одному товару: окно товара, календарь и вектор товара",
+      "val_mae": 5.108,
+      "val_wape": 0.217,
+      "better_than_previous": true
+    },
+    {
+      "change": "продажи 7 и 14 дней назад и среднее 4 таких же дней недели",
+      "val_mae": 7.686,
+      "val_wape": 0.3264,
+      "better_than_previous": false
+    },
+    {
+      "change": "регуляризация: dropout 0,2, затухание весов 1e-4, размер 16, шаг 0,001, терпение 20",
+      "val_mae": 5.566,
+      "val_wape": 0.2364,
+      "better_than_previous": true
+    },
+    {
+      "change": "общая сеть по одному товару: окно товара, календарь и вектор товара + среднее 5 сетей с фиксированными зёрнами",
+      "val_mae": 4.573,
+      "val_wape": 0.1942,
+      "better_than_previous": true
+    }
+  ]
+}
