@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+data/pos.db
+data/secret.key
+data/uploads/
+data/documents/
+ml/data/raw/
+ml/data/*.csv
+frontend/node_modules/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
