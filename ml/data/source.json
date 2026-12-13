@@ -2,7 +2,7 @@
   "name": "French bakery daily sales (Matthieu Gimbert, Kaggle)",
   "page": "https://www.kaggle.com/datasets/matthieugimbert/french-bakery-daily-sales",
   "url": "https://www.kaggle.com/api/v1/datasets/download/matthieugimbert/french-bakery-daily-sales",
-  "license": "Data files © Original Authors (так указано на странице набора на Kaggle)",
+  "license": "Data files © Original Authors",
   "raw_file": "ml/data/raw/french-bakery-daily-sales.zip",
   "sha256": "6e9b164018e9132457e9201eefb58bc6883f60eb54c231f90d4e83d98ae9b9e8",
   "period": [
@@ -49,5 +49,5 @@
     "pain_chocolat_almond": "PAIN CHOCO AMANDES"
   },
   "currency": "EUR",
-  "price_unit": "price_cents — цена в центах евро (минимальная единица валюты данных)"
+  "price_unit": "cent"
 }

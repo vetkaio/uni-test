@@ -9,7 +9,7 @@ SOURCE_PAGE = "https://www.kaggle.com/datasets/matthieugimbert/french-bakery-dai
 SOURCE_URL = (
     "https://www.kaggle.com/api/v1/datasets/download/matthieugimbert/french-bakery-daily-sales"
 )
-SOURCE_LICENSE = "Data files © Original Authors (так указано на странице набора на Kaggle)"
+SOURCE_LICENSE = "Data files © Original Authors"
 RAW_FILE = RAW_DIR / "french-bakery-daily-sales.zip"
 RECEIPT_FILE = RAW_DIR / "download.json"
 TIMEOUT_SECONDS = 120
