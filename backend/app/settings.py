@@ -18,19 +18,10 @@ def load_env_file(path: Path) -> None:
         os.environ.setdefault(key.strip(), value.strip().strip("\"'"))
 
 
-def _database_url(url: str | None) -> str | None:
-    if url is None:
-        return None
-    for prefix in ("postgres://", "postgresql://"):
-        if url.startswith(prefix):
-            return "postgresql+psycopg://" + url[len(prefix) :]
-    return url
-
-
 def build(debug: bool, overrides: Mapping[str, object]) -> dict[str, object]:
     settings: dict[str, object] = {
         "SECRET_KEY": os.environ.get("SECRET_KEY"),
-        "DATABASE_URL": _database_url(os.environ.get("DATABASE_URL")),
+        "DATABASE_URL": os.environ.get("DATABASE_URL"),
         "PROJECT_ROOT": PROJECT_ROOT,
         "DATA_DIR": PROJECT_ROOT / "ml" / "data",
         "ARTIFACTS_DIR": PROJECT_ROOT / "ml" / "artifacts",
